@@ -20,13 +20,13 @@ I studied cognitive science and now use data to help people decide.
 
 ### Main
 
-**[Graph AML](https://github.com/JKYUPSYCHE/graph-aml)** · Team Lead · Team of 4 · [Dashboard](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [Slides](https://github.com/JKYUPSYCHE/graph-aml/blob/main/assets/GraphAML_donmove.pdf)
+**[Graph AML](https://github.com/jinkookyu/graph-aml)** · Team Lead · Team of 4 · [Dashboard](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [Slides](https://github.com/jinkookyu/graph-aml/blob/main/assets/GraphAML_donmove.pdf)
 
 - Compared a graph neural network with XGBoost for detecting money laundering from account-to-account links
 - In the top 500 alerts, the GNN caught 112 more laundering transactions (~$249M)
 - Proposed a two-tier review: investigate high-risk alerts now, follow up on the rest as staffing allows
 
-**[BebeNori](https://github.com/JKYUPSYCHE/bebenori)** · Data Engineer · Team of 4<!-- · [Demo](STREAMLIT_URL) -->
+**[BebeNori](https://github.com/jinkookyu/bebenori)** · Data Engineer · Team of 4<!-- · [Demo](STREAMLIT_URL) -->
 
 - RAG chatbot recommending Seoul public kids' cafés from genuine reviews, with promotional posts filtered out
 - Made follow-up questions keep track of the café just recommended
@@ -34,12 +34,12 @@ I studied cognitive science and now use data to help people decide.
 
 ### Ongoing
 
-- [Game Content Bottleneck Analysis](https://github.com/JKYUPSYCHE/content-bottleneck): Diagnosing progression bottlenecks and supporting operational decisions using gameplay logs
-- [Paper Study](https://github.com/JKYUPSYCHE/paper-study): Understanding AI research and putting ideas into practice
+- [Game Content Bottleneck Analysis](https://github.com/jinkookyu/content-bottleneck): Diagnosing progression bottlenecks and supporting operational decisions using gameplay logs
+- [Paper Study](https://github.com/jinkookyu/paper-study): Understanding AI research and putting ideas into practice
 
 ### Side
 
-- [DCA Investment Dashboard](https://github.com/JKYUPSYCHE/kis-notion): Personal tool that tracks returns (TWR, MDD) with a brokerage API and Notion, and places rebalancing orders
+- [DCA Investment Dashboard](https://github.com/jinkookyu/kis-notion): Personal tool that tracks returns (TWR, MDD) with a brokerage API and Notion, and places rebalancing orders
 
 ## Tools
 
