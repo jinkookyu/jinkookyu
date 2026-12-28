@@ -20,13 +20,13 @@
 
 ### Main
 
-**[돈무브 (Graph AML)](https://github.com/JKYUPSYCHE/graph-aml)** · Team Lead · 4인 · [대시보드](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [발표자료](https://github.com/JKYUPSYCHE/graph-aml/blob/main/assets/GraphAML_donmove.pdf)
+**[돈무브 (Graph AML)](https://github.com/jinkookyu/graph-aml)** · Team Lead · 4인 · [대시보드](https://graphaml-piv3aak2bhadnfuwhxhbhs.streamlit.app/) · [발표자료](https://github.com/jinkookyu/graph-aml/blob/main/assets/GraphAML_donmove.pdf)
 
 - 계좌 간 거래 관계로 자금세탁을 탐지하는 그래프 신경망(GNN)과 XGBoost를 비교
 - 상위 500건 경보 기준, GNN이 112건(약 2.49억 달러) 더 탐지
 - 고위험 경보는 즉시 조사하고 나머지는 후속 조사하는 두 단계 절차 제안
 
-**[베베노리](https://github.com/JKYUPSYCHE/bebenori)** · Data Engineer · 4인<!-- · [데모](STREAMLIT_URL) -->
+**[베베노리](https://github.com/jinkookyu/bebenori)** · Data Engineer · 4인<!-- · [데모](STREAMLIT_URL) -->
 
 - 광고성 후기를 걸러낸 실제 방문 후기로 서울형 키즈카페를 추천하는 RAG 챗봇
 - 꼬리질문에서 직전 추천 매장을 기억하도록 개선
@@ -34,12 +34,12 @@
 
 ### Ongoing
 
-- [게임 콘텐츠 병목 진단](https://github.com/JKYUPSYCHE/content-bottleneck): 플레이 로그 기반 콘텐츠 진행 병목 진단 및 운영 의사결정 지원
-- [Paper Study](https://github.com/JKYUPSYCHE/paper-study): AI 논문 학습 및 핵심 아이디어 구현
+- [게임 콘텐츠 병목 진단](https://github.com/jinkookyu/content-bottleneck): 플레이 로그 기반 콘텐츠 진행 병목 진단 및 운영 의사결정 지원
+- [Paper Study](https://github.com/jinkookyu/paper-study): AI 논문 학습 및 핵심 아이디어 구현
 
 ### Side
 
-- [적립식 투자 대시보드](https://github.com/JKYUPSYCHE/kis-notion): 증권사 API와 Notion으로 수익률(TWR·MDD)을 기록하고 리밸런싱 주문까지 처리하는 개인 도구
+- [적립식 투자 대시보드](https://github.com/jinkookyu/kis-notion): 증권사 API와 Notion으로 수익률(TWR·MDD)을 기록하고 리밸런싱 주문까지 처리하는 개인 도구
 
 ## Tools
 
